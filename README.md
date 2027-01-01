@@ -125,6 +125,15 @@ Working on projects focused on turning raw datasets into meaningful insights.
 <p align="center">
   <img src="https://github-readme-stats-one-bice.vercel.app/api?username=Vashalika&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
 </p>
+---
+
+## 🐍 Watch My Contributions Get Eaten!
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Vashalika/Vashalika/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation"/>
+</p>
+
+---
 
 ---
 
