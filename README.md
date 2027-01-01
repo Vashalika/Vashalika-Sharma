@@ -125,7 +125,7 @@ Working on projects focused on turning raw datasets into meaningful insights.
 <p align="center">
   <img src="https://github-readme-stats-one-bice.vercel.app/api?username=Vashalika&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
 </p>
----
+
 
 ## 🐍 Watch My Contributions Get Eaten!
 
