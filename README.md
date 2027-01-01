@@ -1,21 +1,14 @@
-<h1 align="center">Hi 👋, I'm Vashalika</h1>
+\<h1 align="center">Hi 👋, I'm Vashalika\</h1>
 
-<h3 align="center">
-💻 Data Science Enthusiast | 🐍 Python Developer | 🚀 Future Software Engineer
-</h3>
+\<h3 align="center"> 💻 Data Science Enthusiast | 🐍 Python Developer | 🚀 Future Software Engineer \</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Poppins&size=24&pause=1000&color=6A5ACD&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Python+Developer;Data+Science+Learner;Machine+Learning+Enthusiast;Streamlit+Dashboard+Developer;Always+Learning+New+Technologies"
-       alt="Typing SVG" />
-</p>
+\<p align="center"> \<img src="[https://readme-typing-svg.demolab.com/?font=Poppins&size=24&pause=1000&color=6A5ACD&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Python+Developer;Data+Science+Learner;Machine+Learning+Enthusiast;Streamlit+Dashboard+Developer;Turning+Ideas+Into+Code!;Always+Learning+New+Technologies](https://readme-typing-svg.demolab.com/?font=Poppins\&size=24\&pause=1000\&color=6A5ACD\&center=true\&vCenter=true\&width=750\&lines=Welcome+to+my+GitHub+Profile!;Python+Developer;Data+Science+Learner;Machine+Learning+Enthusiast;Streamlit+Dashboard+Developer;Turning+Ideas+Into+Code!;Always+Learning+New+Technologies)" alt="Typing SVG"/> \</p>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Vashalika&label=Profile+Views&color=6A5ACD&style=for-the-badge"
-       alt="Profile Views" />
-</div>
+\<p align="center"> \<img src="[https://komarev.com/ghpvc/?username=Vashalika&label=PROFILE+VIEWS&color=6A5ACD&style=for-the-badge](https://komarev.com/ghpvc/?username=Vashalika\&label=PROFILE+VIEWS\&color=6A5ACD\&style=for-the-badge)"/> \</p>
 
+---
 
-# 👩‍💻 About Me
+## 👩‍💻 About Me
 
 💜 Passionate about **Data Science & Software Development**
 
@@ -25,154 +18,129 @@
 
 🚀 Interested in **AI, Data Analytics & Automation**
 
-🌱 Always exploring **New Technologies & Tools**
+🌱 Exploring **New Technologies & Tools**
 
 🎯 Goal: Become a **Professional Data Scientist & Software Engineer**
 
 ---
 
-# 🌐 Connect With Me
+## 🌐 Connect With Me
 
-<p align="left">
-
-<a href="https://github.com/Vashalika">
-  <img src="https://skillicons.dev/icons?i=github" />
-</a>
-
-<a href="mailto:yourmail@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" />
-</a>
-
-<a href="https://linkedin.com">
-  <img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-</p>
+\<p align="center"> \<a href="[https://github.com/Vashalika](https://github.com/Vashalika)"> \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="45"/> \</a> \<a href="mailto\:yourmail\@gmail.com"> \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" height="45"/> \</a> \<a href="[https://linkedin.com](https://linkedin.com)"> \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="45"/> \</a> \</p>
 
 ---
 
-# 💻 Tech Stack
+## 💻 Tech Stack
 
-### 🐍 Programming & Development
+### 🐍 Programming Languages
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,html,css,javascript" />
-</p>
+\<p align="center"> \<img src="[https://skillicons.dev/icons?i=python,cpp,java,html,css,javascript](https://skillicons.dev/icons?i=python,cpp,java,html,css,javascript)"/> \</p>
 
 ### 🌐 Web Development
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,bootstrap" />
-</p>
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=react,nodejs,bootstrap](https://skillicons.dev/icons?i=react,nodejs,bootstrap)"/>
+\</p>
 
-### 📊 Data & Databases
+### 📊 Data Science & Databases
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
-</p>
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)"/>
+\</p>
 
 ### 🛠️ Tools & Technologies
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,canva" />
-</p>
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,postman,canva](https://skillicons.dev/icons?i=git,github,vscode,figma,postman,canva)"/>
+\</p>
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
-## 📊 SmartCart Analytics Dashboard
+### 📊 SmartCart Analytics Dashboard
 
-An interactive e-commerce analytics dashboard built using Python and Streamlit.
+An interactive Amazon E-Commerce Product Insights Dashboard built using Python and Streamlit.
 
-**Technologies Used:**
+**Technologies:**
 
-`Python` • `Pandas` • `NumPy` • `Plotly` • `Streamlit` • `Machine Learning`
+`Python` `Pandas` `NumPy` `Plotly` `Streamlit` `SQLite`
 
-### ✨ Highlights
+**✨ Key Features**
 
-✔ Amazon Product Analytics
-✔ Data Cleaning & Processing
-✔ Exploratory Data Analysis
-✔ Interactive Visualizations
-✔ Business Insights
-✔ Machine Learning Integration
+- Amazon Product Analytics
+- Data Cleaning & Processing
+- Exploratory Data Analysis
+- Interactive Visualizations
+- Product & Price Analysis
+- Business Insights
+- SQLite Database Integration
 
----
+### 📈 Data Analytics Projects
 
-## 📈 Data Analytics Projects
+Exploring real-world datasets and transforming raw data into meaningful business insights.
 
-Working on projects focused on turning raw datasets into meaningful insights.
-
-**Areas of Focus:**
-
-✔ Data Cleaning
-
-✔ Exploratory Data Analysis
-
-✔ Data Visualization
-
-✔ Dashboard Development
-
-✔ Business Analytics
-
-✔ Insight Generation
+- Data Cleaning
+- Exploratory Data Analysis
+- Data Visualization
+- Dashboard Development
+- Business Analytics
+- Insight Generation
 
 ---
 
-# 📊 GitHub Statistics
+## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=Vashalika&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-</p>
+\<p align="center"> \<img height="180em" src="[https://github-readme-stats-one-bice.vercel.app/api?username=Vashalika&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true](https://github-readme-stats-one-bice.vercel.app/api?username=Vashalika\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&count_private=true)"/> \</p>
 
 ---
 
-# 🌱 Currently Learning
+## 🐍 Watch My Contributions Get Eaten!
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,mysql,react" />
-</p>
-
-<p align="center">
-  <b>Python • Git • GitHub • VS Code • MySQL • React</b>
-</p>
+\<p align="center">
+\<img src="[https://raw.githubusercontent.com/Vashalika/Vashalika/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Vashalika/Vashalika/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake Animation"/>
+\</p>
 
 ---
 
-# 📈 GitHub Contribution Graph
+## 📈 My Contribution Graph
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/6A5ACD/Vashalika"
-       alt="Vashalika's GitHub Contribution Graph" />
-</p>
+\<p align="center"> \<img src="[https://ghchart.rshah.org/6A5ACD/Vashalika](https://ghchart.rshah.org/6A5ACD/Vashalika)" alt="Vashalika Contribution Graph"/> \</p>
 
 ---
 
-# 💬 Random Dev Quote
+## 🌱 Currently Learning
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=python,git,github,vscode,mysql,react](https://skillicons.dev/icons?i=python,git,github,vscode,mysql,react)"/>
+\</p>
 
----
-
-# 💖 Fun Fact
-
-<p align="center">
-  ✨ Every expert was once a beginner.
-</p>
-
-<p align="center">
-  🚀 <b>Keep Learning • Keep Building • Keep Growing</b>
-</p>
+\<p align="center">
+\<b>Python • Git • GitHub • VS Code • MySQL • React\</b>
+\</p>
 
 ---
 
-<h3 align="center">
-⭐ Thanks for Visiting My Profile ⭐
-</h3>
+## 💬 Developer Quote
 
-<p align="center">
-  <i>Feel free to explore my repositories and projects!</i>
-</p>
+\<p align="center">
+\<img src="[https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=tokyonight)"/>
+\</p>
+
+---
+
+## 💖 Fun Fact
+
+\<p align="center"> ✨ Every expert was once a beginner. \</p>
+
+\<p align="center"> 🚀 \<b>Keep Learning • Keep Building • Keep Growing\</b> \</p>
+
+---
+
+\<h3 align="center"> ⭐ Thanks for Visiting My Profile! ⭐ \</h3>
+
+\<p align="center"> \<i>Feel free to explore my repositories and projects!\</i> \</p>
+
+\<p align="center">
+\<b>Made with 💜 by Vashalika\</b>
+\</p>
