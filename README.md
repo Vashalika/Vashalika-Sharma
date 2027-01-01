@@ -129,7 +129,7 @@ Working on projects focused on turning raw datasets into meaningful insights.
 ## 🐍 Watch My Contributions Get Eaten!
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Vashalika/Vashalika/output/github-contribution-grid-snake-dark.svg"
+  <img src="https://raw.githubusercontent.com/Vashalika/Vashalika-Sharma/output/github-contribution-grid-snake-dark.svg"
        alt="GitHub Contribution Snake Animation"/>
 </p>
 
