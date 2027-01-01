@@ -154,7 +154,7 @@ Working on projects focused on turning raw datasets into meaningful insights.
   <img src="https://ghchart.rshah.org/6A5ACD/Vashalika"
        alt="Vashalika's GitHub Contribution Graph"/>
 </p>
----
+
 
 # 💬 Random Dev Quote
 
